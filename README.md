@@ -17,7 +17,7 @@
 ![](https://github.com/user-attachments/assets/a9934350-cce2-4b8d-a512-d166f2528b76)
 ## Étape 5 — Faire la même chose plus facilement avec Objection
 ![](https://github.com/user-attachments/assets/d2e4f7f2-cd6e-4ae4-9b27-9abc85321bef)
-![](https://github.com/user-attachments/assets/d2e4f7f2-cd6e-4ae4-9b27-9abc85321bef)
+![](https://github.com/user-attachments/assets/ff50ed70-221d-47bc-aa61-3fa4671118e2)
 ## Étape 6 — Medusa
 ![](https://github.com/user-attachments/assets/bb13b96b-477e-42d4-82ad-8785659ad06b)
 ![](https://github.com/user-attachments/assets/99633242-cc3b-43bb-a986-00cdfd425c07)
